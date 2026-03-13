@@ -19,11 +19,13 @@ De applicatie laat gebruikers:
 
 Formule 1 races bekijken
 
-de winnaar van een race zien
+de winnaar van een race zien guige
 
 een rijdersklassement bekijken
 internet documentatie
 
-[[]]
+link naar de dev :[[deve-Guid]]
 
 ## externelinker
+[Github guide : https://github.com]
+[Formula1  official: https://formula1.com]
