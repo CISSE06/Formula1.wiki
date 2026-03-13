@@ -15,6 +15,6 @@ De ontwikkeling gebeurt via issues, branches en pull requests.
 
 ### ### klassement berekenen
 
-### ### Zie ook:
+### ### Zie ook: [[Home]]
 
 → [[Home]]
